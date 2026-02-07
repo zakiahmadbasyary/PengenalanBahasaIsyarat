@@ -96,3 +96,16 @@ Folder ini berisi seluruh tahapan **pra-pemrosesan dataset** sebelum digunakan p
   Digunakan untuk melakukan validasi dataset, memastikan kesesuaian jumlah file, label, dan struktur folder sebelum pelatihan model.
 
 
+
+
+## Hasil Pengujian
+
+![Pengujian Versi Nano](Pengujian/Pengujian Nano.png)
+
+![Pengujian Versi Small](Pengujian/pengujian Small.png)
+
+![Pengujian Versi Medium](Pengujian/pengujian medium.png)
+
+![Pengujian Versi Large](Pengujian/pengujian large.png)
+
+![Pengujian Ke Tunarungu](Pengujian/tunarungu.png)

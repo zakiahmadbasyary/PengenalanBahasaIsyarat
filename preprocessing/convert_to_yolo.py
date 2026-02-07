@@ -4,8 +4,8 @@ import shutil
 # ======================
 # PATH KONFIGURASI
 # ======================
-SOURCE_DATASET = "../dataset_fiks/fiksAug"          # folder dataset lama
-TARGET_DATASET = "../dataset_fiks/fiksData"     # folder dataset baru
+SOURCE_DATASET = "../dataset_banding/Pembagian"          # folder dataset lama
+TARGET_DATASET = "../dataset_banding/fiks"     # folder dataset baru
 
 SPLITS = ["Train", "Val", "Test"]
 

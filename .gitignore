@@ -9,6 +9,7 @@ dataset_fiks/Aug/
 dataset_fiks/awal/
 dataset_fiks/fiks/
 random/
+dataset_banding/
 
 # Ignore common data subfolders anywhere in repo
 **/img/

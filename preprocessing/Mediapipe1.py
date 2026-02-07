@@ -5,9 +5,9 @@ import os
 # ======================
 # KONFIGURASI
 # ======================
-IMAGE_DIR = "../dataset_cad/aug/val/img/Z"
-LABEL_DIR = "../dataset_cad/aug/val/labels/Z"
-CLASS_ID = 25
+IMAGE_DIR = "../dataset_banding/pembagian/val/img/makan"
+LABEL_DIR = "../dataset_banding/pembagian/val/labels/makan"
+CLASS_ID = 28
 PADDING = 0.2  # 20% padding bounding box
 
 os.makedirs(LABEL_DIR, exist_ok=True)
