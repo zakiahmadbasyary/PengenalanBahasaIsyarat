@@ -100,12 +100,12 @@ Folder ini berisi seluruh tahapan **pra-pemrosesan dataset** sebelum digunakan p
 
 ## Hasil Pengujian
 
-![Pengujian Versi Nano](Pengujian/Pengujian Nano.png)
+![Pengujian Versi Nano](Pengujian/nano.png)
 
-![Pengujian Versi Small](Pengujian/pengujian Small.png)
+![Pengujian Versi Small](Pengujian/small.png)
 
-![Pengujian Versi Medium](Pengujian/pengujian medium.png)
+![Pengujian Versi Medium](Pengujian/medium.png)
 
-![Pengujian Versi Large](Pengujian/pengujian large.png)
+![Pengujian Versi Large](Pengujian/large.png)
 
 ![Pengujian Ke Tunarungu](Pengujian/tunarungu.png)
